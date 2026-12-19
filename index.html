@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>于朦胧 · 纪念 | In Loving Memory of Alan Yu</title>
+<meta name="description" content="于朦胧（Alan Menglong Yu，1988.06.15 — 2025.09.11）纪念页 · 于朦胧全球长椅">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Noto Serif SC", "Songti SC", "SimSun", serif;
+    background: #faf8f4;
+    color: #2e2a26;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  main { text-align: center; padding: 3rem 1.5rem; max-width: 1120px; }
+  .en-small {
+    letter-spacing: .35em;
+    text-transform: uppercase;
+    color: #9a8d78;
+    font-size: .8rem;
+  }
+  h1 {
+    font-size: 3.2rem;
+    font-weight: 600;
+    letter-spacing: .25em;
+    text-indent: .25em;
+    margin: 1.2rem 0 .4rem;
+  }
+  .name-en { letter-spacing: .3em; color: #6f6455; font-size: 1rem; }
+  .dates { margin: 1.4rem 0 2.2rem; color: #6f6455; letter-spacing: .2em; font-size: 1.05rem; }
+  .rule { width: 56px; height: 1px; background: #c9b894; margin: 0 auto; }
+  .motto { font-size: 1.35rem; letter-spacing: .45em; text-indent: .45em; margin: 2.2rem 0; color: #4a4238; }
+  .proj { color: #6f6455; line-height: 2.1; font-size: 1rem; }
+  .media { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin: 2.4rem auto 0; align-items: start; }
+  .media figure { margin: 0; }
+  .media img { width: 100%; height: auto; display: block; border: 1px solid #e3dac8; background: #fff; cursor: zoom-in; }
+  .media figcaption { margin-top: .7rem; color: #6f6455; font-size: .95rem; letter-spacing: .12em; }
+  .video-placeholder { aspect-ratio: 5500 / 5000; display: flex; align-items: center; justify-content: center; border: 1px solid #e3dac8; background: #f3eee3; color: #9a8d78; letter-spacing: .25em; text-indent: .25em; }
+  @media (max-width: 700px) { .media { grid-template-columns: 1fr; } }
+  footer { margin-top: 3.2rem; color: #a2937c; font-size: .9rem; line-height: 2; letter-spacing: .08em; }
+  .cal-module { max-width: 860px; margin: 3.2rem auto 0; padding-top: 2.6rem; border-top: 1px solid #e3dac8; text-align: center; }
+.cal-module .en-small{letter-spacing:.35em;text-transform:uppercase;color:#9a8d78;font-size:.78rem}
+.cal-module h2.cal-title{font-size:2rem;letter-spacing:.25em;text-indent:.25em;margin:.8rem 0 .3rem;font-weight:600}
+.cal-module .sub{color:#6f6455;letter-spacing:.15em;font-size:.95rem}
+.cal-module .sky{position:relative;height:156px;overflow:hidden;margin:.6rem 0 0}
+.cal-module .crane{position:absolute;left:-190px;top:22px;width:170px;height:113px;overflow:hidden;animation:fly 16s linear infinite}
+.cal-module .crane .bob{animation:bob 1.6s ease-in-out infinite}
+.cal-module .crane img{width:1530px;max-width:none;height:113px;display:block;animation:trio-frames 1.62s steps(9) infinite}
+@keyframes trio-frames{from{transform:translateX(0)}to{transform:translateX(-1530px)}}
+@keyframes fly{0%{transform:translateX(0)}100%{transform:translateX(1050px)}}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
+.cal-module .cloud{position:absolute;color:#e3dac8;font-size:1.6rem;letter-spacing:.5em;animation:drift 26s linear infinite}
+@keyframes drift{from{transform:translateX(60px)}to{transform:translateX(-140px)}}
+.cal-module .bar{display:flex;justify-content:center;align-items:center;gap:.7rem;margin:1rem 0;flex-wrap:wrap}
+.cal-module .bar button,.cal-module .bar select{font:inherit;background:#fff;border:1px solid #e3dac8;color:#4a4238;padding:.42rem .9rem;border-radius:999px;cursor:pointer}
+.cal-module .bar button:hover{border-color:#c9b894}
+.cal-module #cal-cal-ym{font-size:1.25rem;letter-spacing:.2em;min-width:9.5em}
+.cal-module table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e3dac8}
+.cal-module th{padding:.7rem 0;color:#9a8d78;font-weight:400;letter-spacing:.2em;border-bottom:1px solid #efe8d8}
+.cal-module td{width:14.28%;height:74px;vertical-align:top;padding:.45rem;border:1px solid #f3eee3;cursor:pointer;position:relative}
+.cal-module td:hover{background:#f7f2e7}
+.cal-module td.empty{cursor:default;background:#fbf9f5}
+.cal-module td.before{cursor:default;background:#fbf9f5;color:#cfc6b4}
+.cal-module .bar button:disabled{opacity:.35;cursor:default}
+.cal-module td.sel{background:#f3ead6;outline:2px solid #c9b894;outline-offset:-2px}
+.cal-module .dnum{font-size:1.05rem}
+.cal-module .mark{position:absolute;left:0;right:0;bottom:6px;color:#c0392b;font-size:.95rem}
+.cal-module .mark small{display:block;color:#9a8d78;font-size:.68rem;letter-spacing:.05em}
+.cal-module #cal-panel{margin-top:1.4rem;background:#fff;border:1px solid #e3dac8;padding:1.4rem;text-align:left}
+.cal-module #cal-panel h2{font-size:1.2rem;letter-spacing:.12em;margin-bottom:.4rem}
+.cal-module .tag{display:inline-block;border:1px solid #c9b894;color:#8a7a5c;border-radius:999px;padding:.1rem .7rem;font-size:.8rem;margin-left:.6rem;vertical-align:middle}
+.cal-module #cal-panel p{color:#6f6455;line-height:1.9;margin:.5rem 0}
+.cal-module #cal-panel img{width:100%;max-width:520px;height:auto;display:block;margin:.8rem auto;border:1px solid #e3dac8}
+.cal-module .wb-imgs{margin:.6rem 0}
+.cal-module .wb-imgs img{width:100%;max-width:520px;height:auto;display:block;margin:0 auto}
+.cal-module .none{color:#9a8d78;text-align:center;letter-spacing:.2em;padding:1rem 0}
+@media(max-width:640px){.cal-module td{height:56px}.cal-module .mark small{display:none}.cal-module h2.cal-title{font-size:1.55rem}}
+
+.cal-module #cal-ym{font-size:1.25rem;letter-spacing:.2em;min-width:9.5em}
+.cal-module .mark.weibo{color:#b08d4f}
+.cal-module .mark.both{color:#c0392b}
+.cal-module #cal-status{min-height:1.6em;color:#9a8d78;font-size:.9rem;letter-spacing:.08em;margin-top:.6rem}
+.cal-module #cal-status button{font:inherit;background:#fff;border:1px solid #c9b894;color:#4a4238;padding:.15rem .8rem;border-radius:999px;cursor:pointer;margin-left:.6rem}
+.cal-module .day-summary{color:#9a8d78;font-size:.9rem;letter-spacing:.08em;margin:.2rem 0 1rem}
+.cal-module .wb-entry{border-top:1px solid #efe8d8;padding:.9rem 0}
+.cal-module .wb-head{color:#8a7a5c;font-size:.88rem;letter-spacing:.08em;margin-bottom:.35rem}
+.cal-module .wb-head .src{border:1px solid #c9b894;border-radius:999px;padding:.05rem .65rem;margin-right:.6rem}
+.cal-module .wb-text{color:#4a4238;line-height:1.9;white-space:pre-wrap;word-break:break-word}
+.cal-module .wb-empty{color:#9a8d78}
+.cal-module .wb-video{width:100%;max-width:520px;height:auto;display:block;margin:.8rem auto;border:1px solid #e3dac8;background:#000}
+.cal-module .wb-note{color:#9a8d78;font-size:.92rem;letter-spacing:.06em;padding:.8rem 0;border-top:1px solid #efe8d8}
+</style>
+<link rel="preload" as="image" href="https://yumenglong.loc.cc/map_preview_s.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="https://yumenglong.loc.cc/trio_sprite_s.png">
+</head>
+<body>
+<main>
+  <div class="en-small">In Loving Memory</div>
+  <h1>于朦胧</h1>
+  <div class="name-en">ALAN MENGLONG YU</div>
+  <div class="dates">1988.06.15 — 2025.09.11</div>
+  <div class="rule"></div>
+  <div class="motto">生而为人 · 向阳而生</div>
+  <p class="proj">于朦胧全球长椅<br>飞向世界的小仙鹤 · 全球 64 组长椅</p>
+  <section class="media">
+    <figure>
+      <a href="https://yumenglong.loc.cc/map.png?v=20261219e" id="map-link" target="_blank" rel="noopener" title="点击查看原图"><img id="map-img" src="https://yumenglong.loc.cc/map_preview_s.jpg" width="900" height="818" loading="eager" decoding="async" alt="于朦胧全球 64 组长椅地图"></a>
+      <figcaption>全球 64 组长椅地图（点击看原图）</figcaption>
+    </figure>
+    <figure>
+      <div class="video-placeholder">视频即将上传</div>
+      <figcaption>视频</figcaption>
+    </figure>
+  </section>
+  <section class="cal-module" aria-label="小仙鹤日历">
+<div class="en-small">Crane Calendar</div>
+<h2 class="cal-title">小仙鹤日历</h2>
+<div class="sub">于朦胧的每一天 · 从 1988 年 6 月 15 日起 · 点一个日期，看那天的他</div>
+<div class="sky"><span class="cloud" style="right:12%;top:16px">☁ ☁</span><span class="cloud" style="right:46%;top:56px;animation-duration:34s">☁</span>
+<div class="crane"><div class="bob"><img src="https://yumenglong.loc.cc/trio_sprite_s.png" width="1530" height="113" loading="eager" decoding="async" alt="三人组"></div></div></div>
+<div class="bar">
+<button id="cal-py">« 上一年</button><button id="cal-pm">‹ 上月</button>
+<span id="cal-ym"></span>
+<button id="cal-nm">下月 ›</button><button id="cal-ny">下一年 »</button>
+</div>
+<div class="bar"><select id="cal-ys"></select><select id="cal-ms"></select><button id="cal-birth">回到生日</button><button id="cal-today">回到有记录的最近一天</button></div>
+<table><thead><tr><th>日</th><th>一</th><th>二</th><th>三</th><th>四</th><th>五</th><th>六</th></tr></thead><tbody id="cal-cal"></tbody></table>
+<div id="cal-status" role="status" aria-live="polite"></div>
+<section id="cal-panel"></section>
+  </section>
+  <footer>
+    亲吻人间的天使，唤醒深处善良与爱，传递恒久远。<br>
+    本站为路人自发纪念 · 非官方
+  </footer>
+</main>
+<script>
+const EVENTS=[{"date": "1988-06-15", "title": "于朦胧出生", "type": "生日", "desc": "1988年6月15日出生。日历从这一天开始算起。", "media": [], "link": ""}, {"date": "2024-12-31", "title": "同YML一起奔赴2025 · 山东泰安天平湖", "type": "活动", "desc": "工作室2024-12-31发布，棕色长大衣一组16张，拍摄地泰安天平湖（启航2025主会场）。", "media": [{"kind": "image", "thumb": "https://yumenglong.loc.cc/cal/thumb_01_s.jpg", "w": 520, "h": 780}], "link": ""}, {"date": "2024-12-01", "title": "12月的第一天 · BossYML深圳记", "type": "活动", "desc": "工作室2024-12-01发布，深圳前海壹方城。", "media": [{"kind": "image", "thumb": "https://yumenglong.loc.cc/cal/thumb_02_s.jpg", "w": 520, "h": 371}], "link": ""}, {"date": "2024-12-14", "title": "今日BossYML尔滨记", "type": "活动", "desc": "工作室2024-12-14发布，哈尔滨。", "media": [{"kind": "image", "thumb": "https://yumenglong.loc.cc/cal/thumb_03_s.jpg", "w": 520, "h": 728}], "link": ""}, {"date": "2024-12-21", "title": "BossYML昆明记", "type": "活动", "desc": "工作室2024-12-21发布，昆明。", "media": [{"kind": "image", "thumb": "https://yumenglong.loc.cc/cal/thumb_04_s.jpg", "w": 520, "h": 293}], "link": ""}, {"date": "2025-05-31", "title": "央视端午晚会", "type": "节目", "desc": "工作室2025-05-31发布，央视端午晚会造型。", "media": [{"kind": "image", "thumb": "https://yumenglong.loc.cc/cal/thumb_05_s.jpg", "w": 520, "h": 728}], "link": ""}, {"date": "2025-04-11", "title": "《侠客行不通》开播", "type": "节目", "desc": "工作室2025-04-11发布开播图。", "media": [{"kind": "image", "thumb": "https://yumenglong.loc.cc/cal/thumb_06_s.jpg", "w": 520, "h": 292}], "link": ""}, {"date": "2020-09-28", "title": "北京飞昆明 · 机场路透", "type": "路透", "desc": "白红绿针织开衫、黑帽，北京飞昆明当天一组。", "media": [{"kind": "image", "thumb": "https://yumenglong.loc.cc/cal/thumb_07_s.jpg", "w": 520, "h": 781}], "link": ""}, {"date": "2018-08-09", "title": "抱着福丽", "type": "图片", "desc": "2018-08-09抱福丽原图。", "media": [{"kind": "image", "thumb": "https://yumenglong.loc.cc/cal/thumb_08_s.jpg", "w": 520, "h": 780}], "link": ""}, {"date": "2019-06-06", "title": "北京国际大学生影像展", "type": "活动", "desc": "2019-06-06北京国际大学生影像展。", "media": [{"kind": "image", "thumb": "https://yumenglong.loc.cc/cal/thumb_09_s.jpg", "w": 520, "h": 780}], "link": ""}, {"date": "2019-06-14", "title": "北京飞杭州 · 机场路透", "type": "路透", "desc": "2019-06-14北京飞杭州。", "media": [{"kind": "image", "thumb": "https://yumenglong.loc.cc/cal/thumb_10_s.jpg", "w": 520, "h": 780}], "link": ""}, {"date": "2021-12-14", "title": "它基金暖冬音乐会 · 唱《遇见》", "type": "视频", "desc": "爱它的日常2021-12-14发帖，暖冬音乐会献唱《遇见》。", "media": [{"kind": "image", "thumb": "https://yumenglong.loc.cc/cal/thumb_11_s.jpg", "w": 520, "h": 924}], "link": ""}, {"date": "2017-06-10", "title": "宝路公益 · 形象大使", "type": "活动", "desc": "2017-06-10宝路形象大使微博，公益捐狗粮。", "media": [], "link": ""}];
+/*PURE-BEGIN*/
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"https://yumenglong.loc.cc/g,'&quot;').replace(/'/g,'&#39;')}
+// Display-only fix for PDF line-break spaces inside the name; stored text is unchanged.
+function cleanText(s){return String(s==null?'':s).replace(/于朦\s+胧/g,'于朦胧').replace(/于\s+朦胧/g,'于朦胧')}
+function isUnknownTime(t){return !t||t==='00:00'}
+function displayTime(t){return isUnknownTime(t)?'时间未标注':t}
+function sortEntries(rows){return rows.slice().sort(function(a,b){
+  var au=isUnknownTime(a.time)?1:0,bu=isUnknownTime(b.time)?1:0;
+  if(au!==bu)return au-bu;
+  return String(a.time||'').localeCompare(String(b.time||''));
+})}
+function entriesForDay(rows,ds){return sortEntries((rows||[]).filter(function(e){return e.date===ds}))}
+function countsByDay(rows){var m={};(rows||[]).forEach(function(e){m[e.date]=(m[e.date]||0)+1});return m}
+function latestDate(featured,rows){
+  var all=featured.map(function(e){return e.date}).concat((rows||[]).map(function(e){return e.date}));
+  return all.length?all.sort().pop():null;
+}
+function entryHtml(e){
+  var text=cleanText(e.text).trim();
+  var body=text?esc(text):'<span class="wb-empty">（图片微博）</span>';
+  var imgs=(e.images&&e.images.length)?'<div class="wb-imgs">'+e.images.map(function(u){return '<img src="'+esc(u)+'" loading="eager" decoding="async" alt="">'}).join('')+'</div>':'';
+  var vids=(e.videos&&e.videos.length)?e.videos.map(function(v){return '<video class="wb-video" controls preload="none" playsinline'+(v.poster?' poster="'+esc(v.poster)+'"':'')+' src="'+esc(v.src)+'"></video>'}).join(''):'';
+  return '<div class="wb-entry"><div class="wb-head"><span class="src">'+esc(e.source)+'</span>'+esc(displayTime(e.time))+'</div>'
+    +'<div class="wb-text">'+body+'</div>'+imgs+vids+'</div>';
+}
+/*PURE-END*/
+const byDate={};EVENTS.forEach(e=>{(byDate[e.date]=byDate[e.date]||[]).push(e)});
+const MIN_Y=1988,MIN_M=5,MIN_DATE='1988-06-15';
+const MAX_Y=2025,MAX_M=11; // no records after 2025-09-16; no empty 2026
+const DATA_MIN_Y=2024,DATA_MAX_Y=2025;
+const LATEST_DATE='2025-09-16'; // max date across featured + all 2770 weibo records
+let cur=new Date(2024,11,1),sel=null;
+const yearCache={};   // year -> rows array (loaded)
+const yearPending={}; // year -> Promise
+const yearError={};   // year -> true
+let loadToken=0;
+function clampCur(){
+  if(cur.getFullYear()<MIN_Y||(cur.getFullYear()===MIN_Y&&cur.getMonth()<MIN_M))cur=new Date(MIN_Y,MIN_M,1);
+  if(cur.getFullYear()>MAX_Y||(cur.getFullYear()===MAX_Y&&cur.getMonth()>MAX_M))cur=new Date(MAX_Y,MAX_M,1);
+}
+const ys=document.getElementById('cal-ys'),ms=document.getElementById('cal-ms');
+for(let y=MIN_Y;y<=MAX_Y;y++){let o=document.createElement('option');o.value=y;o.text=y+'年';ys.appendChild(o)}
+for(let m=1;m<=12;m++){let o=document.createElement('option');o.value=m-1;o.text=m+'月';ms.appendChild(o)}
+function fmt(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function setStatus(html){document.getElementById('cal-status').innerHTML=html||''}
+function loadYear(y){
+  if(y<DATA_MIN_Y||y>DATA_MAX_Y)return Promise.resolve([]);
+  if(yearCache[y])return Promise.resolve(yearCache[y]);
+  if(yearPending[y])return yearPending[y];
+  delete yearError[y];
+  yearPending[y]=fetch('data/'+y+'.json?v=20261219g')
+    .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()})
+    .then(function(rows){yearCache[y]=rows;delete yearPending[y];return rows})
+    .catch(function(err){delete yearPending[y];yearError[y]=true;throw err});
+  return yearPending[y];
+}
+function ensureYear(y){
+  if(y<DATA_MIN_Y||y>DATA_MAX_Y){setStatus('');return}
+  if(yearCache[y]){setStatus('');return}
+  const token=++loadToken;
+  setStatus('正在加载 '+y+' 年的微博记录…');
+  loadYear(y).then(function(){
+    if(token!==loadToken)return;
+    setStatus('');render();
+    if(sel&&+sel.slice(0,4)===y)show(sel,false,true);
+  }).catch(function(){
+    if(token!==loadToken)return;
+    setStatus(y+' 年的微博记录加载失败，精选内容仍可查看。<button type="button" id="cal-retry">重试</button>');
+    const b=document.getElementById('cal-retry');
+    if(b)b.onclick=function(){ensureYear(y);if(sel)show(sel,false,true)};
+    if(sel&&+sel.slice(0,4)===y)show(sel,false,true);
+  });
+}
+function render(){
+ clampCur();
+ const atMin=cur.getFullYear()===MIN_Y&&cur.getMonth()===MIN_M;
+ const atMax=cur.getFullYear()===MAX_Y&&cur.getMonth()===MAX_M;
+ document.getElementById('cal-pm').disabled=atMin;
+ document.getElementById('cal-py').disabled=cur.getFullYear()===MIN_Y;
+ document.getElementById('cal-nm').disabled=atMax;
+ document.getElementById('cal-ny').disabled=cur.getFullYear()===MAX_Y;
+ [...ms.options].forEach(o=>{o.disabled=(cur.getFullYear()===MIN_Y&&+o.value<MIN_M)||(cur.getFullYear()===MAX_Y&&+o.value>MAX_M)});
+ document.getElementById('cal-ym').textContent=cur.getFullYear()+' 年 '+(cur.getMonth()+1)+' 月';
+ ys.value=cur.getFullYear();ms.value=cur.getMonth();
+ const counts=countsByDay(yearCache[cur.getFullYear()]||[]);
+ const first=new Date(cur.getFullYear(),cur.getMonth(),1),start=first.getDay();
+ const days=new Date(cur.getFullYear(),cur.getMonth()+1,0).getDate();
+ let html='',d=1;
+ for(let r=0;r<6&&d<=days;r++){html+='<tr>';
+  for(let c=0;c<7;c++){
+   if((r===0&&c<start)||d>days){html+='<td class="empty"></td>';continue}
+   const ds=fmt(new Date(cur.getFullYear(),cur.getMonth(),d)),ev=byDate[ds],n=counts[ds]||0;
+   if(ds<MIN_DATE){html+='<td class="before"><span class="dnum">'+d+'</span></td>';d++;continue}
+   let mark='';
+   if(ev&&n)mark='<span class="mark both">♥<small>'+esc(ev[0].type)+' · '+n+'条</small></span>';
+   else if(ev)mark='<span class="mark">♥<small>'+esc(ev[0].type)+'</small></span>';
+   else if(n)mark='<span class="mark weibo">•<small>'+n+'条</small></span>';
+   html+='<td data-d="'+ds+'" class="'+(sel===ds?'sel':'')+'" title="'+ds+(n?' · '+n+' 条微博记录':'')+'"><span class="dnum">'+d+'</span>'+mark+'</td>';
+   d++;
+  }html+='</tr>'}
+ document.getElementById('cal-cal').innerHTML=html;
+ document.querySelectorAll('.cal-module td[data-d]').forEach(td=>td.onclick=()=>show(td.dataset.d));
+}
+function featuredHtml(ev){
+  return ev.map(e=>'<h2>'+esc(e.date)+' · '+esc(e.title)+'<span class="tag">'+esc(e.type)+'</span></h2><p>'+esc(e.desc)+'</p>'
+   +e.media.map(m=>'<img src="'+esc(m.thumb)+'" width="'+(m.w||520)+'" height="'+(m.h||520)+'" loading="eager" fetchpriority="high" decoding="async" alt="'+esc(e.title)+'">').join('')
+   +(e.link?'<p><a href="'+esc(e.link)+'">查看原帖</a></p>':'')).join('<hr style="border:none;border-top:1px solid #efe8d8;margin:1.2rem 0">');
+}
+function show(ds,scroll,fromLoad){
+ sel=ds;
+ const y=+ds.slice(0,4);
+ if(cur.getFullYear()!==y||cur.getMonth()!==+ds.slice(5,7)-1)cur=new Date(y,+ds.slice(5,7)-1,1);
+ render();
+ if(!fromLoad)ensureYear(y);
+ const ev=byDate[ds],p=document.getElementById('cal-panel');
+ let html='';
+ if(ev)html+=featuredHtml(ev);
+ if(y>=DATA_MIN_Y&&y<=DATA_MAX_Y&&!yearCache[y]){
+   html+='<div class="wb-note">'+(yearError[y]
+     ? y+' 年的微博记录加载失败，请点上方「重试」。'
+     : '正在加载这一天的微博记录…')+'</div>';
+   if(!ev)html='<h2>'+esc(ds)+'</h2>'+html;
+   p.innerHTML=html;
+ }else{
+   const rows=entriesForDay(yearCache[y]||[],ds);
+   if(!ev&&!rows.length){
+     p.innerHTML='<div class="none">'+esc(ds)+'<br>这一天暂无记录，小仙鹤还在路上</div>';
+   }else{
+     if(!ev)html+='<h2>'+esc(ds)+'</h2>';
+     if(rows.length){
+       html+='<div class="day-summary">这一天共 '+rows.length+' 条微博记录（于朦胧 / 工作室 / 萌朦小室）</div>'
+         +rows.map(entryHtml).join('');
+     }else if(ev){
+       html+='<div class="wb-note">这一天暂无微博原文记录。</div>';
+     }
+     p.innerHTML=html;
+   }
+ }
+ if(scroll!==false&&!fromLoad)p.scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+document.getElementById('cal-pm').onclick=()=>{cur.setMonth(cur.getMonth()-1);render();ensureYear(cur.getFullYear())};
+document.getElementById('cal-nm').onclick=()=>{cur.setMonth(cur.getMonth()+1);render();ensureYear(cur.getFullYear())};
+document.getElementById('cal-py').onclick=()=>{cur.setFullYear(cur.getFullYear()-1);render();ensureYear(cur.getFullYear())};
+document.getElementById('cal-ny').onclick=()=>{cur.setFullYear(cur.getFullYear()+1);render();ensureYear(cur.getFullYear())};
+ys.onchange=()=>{cur.setFullYear(+ys.value);render();ensureYear(cur.getFullYear())};
+ms.onchange=()=>{cur.setMonth(+ms.value);render()};
+document.getElementById('cal-birth').onclick=()=>{cur=new Date(MIN_Y,MIN_M,1);show(MIN_DATE)};
+document.getElementById('cal-today').onclick=()=>{show(LATEST_DATE)};
+render();show('2024-12-31',false);
+</script>
+</body>
+</html>
